@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/CYBERLEEK-2ea043?style=for-the-badge&labelColor=0d1117" alt="CyberLeek" height="42">
-</p>
+<h1 align="center">CyberLeek</h1>
 
 <p align="center">
   <strong>GTA 6 on Windows 10/11.</strong><br>
@@ -193,7 +191,7 @@ Not by moving the folder. Run `setup.exe` again, point it at the new drive, and 
 Yes. Setup never touches `Documents\Leonida\Saves`. Back the folder up anyway.
 
 **Is multiplayer there?**
-Single-player only. The build ships no online layer.
+Single-player only. The build ships no network layer.
 
 **Which build should I take?**
 The newest. Drop back a build only if the newest fails on your machine — the older ones are intact, not patched copies.
